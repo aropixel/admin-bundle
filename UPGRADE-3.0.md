@@ -37,3 +37,13 @@ checking in templates carried over from 1.x/2.x.
   A table relying on the old convention receives the HTML page instead of JSON and
   stays on its loading indicator. Give such tables an explicit `data-src` (or
   `data-ajax-url`) pointing to their JSON route.
+* **An asset mapper path left over from 2.x hides the application's own files.**
+  Some 2.x installations listed `vendor/aropixel/admin-bundle/assets/` under
+  `framework.asset_mapper.paths`. 3.0 registers that folder itself, under the
+  `@aropixel/admin-bundle` namespace. If the old entry stays, the bundle's files
+  are also mapped without a prefix, and the bundle's `admin.js` takes the
+  logical path `admin.js` from the application's `assets/admin.js`, even when
+  `assets/` is listed first. The application's admin entrypoint then never
+  loads, with no error. Remove that entry from `config/packages/asset_mapper.yaml`
+  (`bin/console debug:asset-map` should map `admin.js`, if anything, to a file
+  of the application).
