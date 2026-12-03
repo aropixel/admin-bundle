@@ -166,10 +166,23 @@ span.select2-selection__clear {
     z-index: 10100
 }
 
+/*
+ * A single select that select2 has not taken over — markup injected after page load (an AJAX
+ * panel, an offcanvas), a form without the init script. It must stay a usable native field:
+ * full width like the other inputs (Bootstrap's `.form-control` already says 100%; the 50px this
+ * rule used to pin came from the Stisla era and squeezed every such field to a few letters), and
+ * a chevron, since `.form-control` strips the native arrow with `appearance: none`.
+ *
+ * The DataTables length menu, the one select meant to stay compact, sizes itself in
+ * `components/_table.css`.
+ */
 select.form-control:not([size]):not([multiple]) {
-    padding: 7px var(--aro-space-3);
     height: 36px;
-    width: 50px;
+    padding: 7px calc(var(--aro-space-3) + 20px) 7px var(--aro-space-3);
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3e%3cpath fill='none' stroke='%236b7390' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='m2 5 6 6 6-6'/%3e%3c/svg%3e");
+    background-position: right var(--aro-space-3) center;
+    background-repeat: no-repeat;
+    background-size: 12px 12px;
 }
 
 .select2-container--default .select2-selection--multiple .select2-selection__arrow,
