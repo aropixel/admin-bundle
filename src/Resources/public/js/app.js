@@ -856,7 +856,10 @@ function ignoreOpeningClick(picker) {
 
 function activateDatePicker($element) {
 
-    if (!$element.length) {
+    // The plugin ships with `Form/base.html.twig` only. A page that renders a date field without
+    // extending it must keep a plain text field, not throw: the exception would abort every
+    // initialisation that follows in app.js (select2, editors, pickers…).
+    if (!$element.length || typeof $element.pickadate !== 'function') {
         return false;
     }
 
@@ -893,7 +896,8 @@ function activateDatePicker($element) {
 
 function activateTimePicker($element) {
 
-    if (!$element.length) {
+    // Same guard as activateDatePicker: clockpicker comes with `Form/base.html.twig` only.
+    if (!$element.length || typeof $element.clockpicker !== 'function') {
         return false;
     }
 

@@ -113,6 +113,11 @@
     height: var(--aro-space-8);
 }
 
+/* The length menu holds two digits: as wide as its content, not as the header. */
+.datatable-header .dataTables_length select.form-control {
+    width: auto;
+}
+
 .dataTables_length > label > span:first-child {
     float: left;
     margin: var(--aro-space-2) var(--aro-space-4);
