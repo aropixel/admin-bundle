@@ -329,6 +329,18 @@
         <source>activation.request_expired.description</source>
         <target>Veuillez vous rapprocher d'un administrateur pour finaliser la création de votre compte.</target>
       </trans-unit>
+      <trans-unit id="reset.request_expired.title" resname="reset.request_expired.title">
+        <source>reset.request_expired.title</source>
+        <target>Votre lien de réinitialisation a expiré !</target>
+      </trans-unit>
+      <trans-unit id="reset.request_expired.description" resname="reset.request_expired.description">
+        <source>reset.request_expired.description</source>
+        <target>Pour des raisons de sécurité, ce lien n'est plus valable. Vous pouvez demander un nouveau lien de réinitialisation.</target>
+      </trans-unit>
+      <trans-unit id="reset.request_expired.link" resname="reset.request_expired.link">
+        <source>reset.request_expired.link</source>
+        <target>Demander un nouveau lien</target>
+      </trans-unit>
       <trans-unit id="qwxaFiH" resname="activation.choose_password.title">
         <source>activation.choose_password.title</source>
         <target>Veuillez choisir un mot de passe afin d'activer votre compte.</target>

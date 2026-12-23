@@ -325,6 +325,18 @@
         <source>activation.request_expired.description</source>
         <target>Por favor, contacte a un administrador para finalizar la creación de su cuenta.</target>
       </trans-unit>
+      <trans-unit id="reset.request_expired.title" resname="reset.request_expired.title">
+        <source>reset.request_expired.title</source>
+        <target>¡Su enlace de restablecimiento ha caducado!</target>
+      </trans-unit>
+      <trans-unit id="reset.request_expired.description" resname="reset.request_expired.description">
+        <source>reset.request_expired.description</source>
+        <target>Por motivos de seguridad, este enlace ya no es válido. Puede solicitar un nuevo enlace de restablecimiento.</target>
+      </trans-unit>
+      <trans-unit id="reset.request_expired.link" resname="reset.request_expired.link">
+        <source>reset.request_expired.link</source>
+        <target>Solicitar un nuevo enlace</target>
+      </trans-unit>
       <trans-unit id="qwxaFiH" resname="activation.choose_password.title">
         <source>activation.choose_password.title</source>
         <target>Por favor, elija una contraseña para activar su cuenta.</target>

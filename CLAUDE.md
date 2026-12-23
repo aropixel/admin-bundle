@@ -52,6 +52,13 @@ The catalogue exists in **two forms**, and they must not drift:
 
 ## Non-obvious invariants
 
+### Security pages take the configured logo
+`Security/`, `Reset/`, `First/` and `Activation/` templates render `asset(admin_theme.logo.path)`, never a
+hard-coded `bundles/aropixeladmin/img/logo.png` (the default value of that option): a consumer that sets
+its own logo must see it on every unauthenticated page too. Every view a status controller maps
+(`Reset\RequestStatusAction`, `Reset\AccountStatusAction`, `Activation\RequestStatusAction`) must exist —
+a missing one is a 500 on a real path (an expired link).
+
 ### Bootstrap lives in `@layer bootstrap` — and `!important` reverses that
 
 - For **normal** declarations, unlayered CSS (ours, and an integrator's) beats layered

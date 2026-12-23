@@ -325,6 +325,18 @@
         <source>activation.request_expired.description</source>
         <target>Prosím kontaktujte správce, aby dokončil vytváření vašeho účtu.</target>
       </trans-unit>
+      <trans-unit id="reset.request_expired.title" resname="reset.request_expired.title">
+        <source>reset.request_expired.title</source>
+        <target>Váš odkaz pro obnovení vypršel!</target>
+      </trans-unit>
+      <trans-unit id="reset.request_expired.description" resname="reset.request_expired.description">
+        <source>reset.request_expired.description</source>
+        <target>Z bezpečnostních důvodů již tento odkaz není platný. Můžete si vyžádat nový odkaz pro obnovení.</target>
+      </trans-unit>
+      <trans-unit id="reset.request_expired.link" resname="reset.request_expired.link">
+        <source>reset.request_expired.link</source>
+        <target>Vyžádat nový odkaz</target>
+      </trans-unit>
       <trans-unit id="qwxaFiH" resname="activation.choose_password.title">
         <source>activation.choose_password.title</source>
         <target>Prosím zvolte heslo pro aktivaci vašeho účtu.</target>
