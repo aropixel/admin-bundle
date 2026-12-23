@@ -325,6 +325,18 @@
         <source>activation.request_expired.description</source>
         <target>Bitte kontaktieren Sie einen Administrator, um die Erstellung Ihres Kontos abzuschließen.</target>
       </trans-unit>
+      <trans-unit id="reset.request_expired.title" resname="reset.request_expired.title">
+        <source>reset.request_expired.title</source>
+        <target>Ihr Link zum Zurücksetzen ist abgelaufen!</target>
+      </trans-unit>
+      <trans-unit id="reset.request_expired.description" resname="reset.request_expired.description">
+        <source>reset.request_expired.description</source>
+        <target>Aus Sicherheitsgründen ist dieser Link nicht mehr gültig. Sie können einen neuen Link zum Zurücksetzen anfordern.</target>
+      </trans-unit>
+      <trans-unit id="reset.request_expired.link" resname="reset.request_expired.link">
+        <source>reset.request_expired.link</source>
+        <target>Neuen Link anfordern</target>
+      </trans-unit>
       <trans-unit id="qwxaFiH" resname="activation.choose_password.title">
         <source>activation.choose_password.title</source>
         <target>Bitte wählen Sie ein Passwort, um Ihr Konto zu aktivieren.</target>

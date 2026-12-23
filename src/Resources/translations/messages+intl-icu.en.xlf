@@ -325,6 +325,18 @@
         <source>activation.request_expired.description</source>
         <target>Please contact an administrator to finalize the creation of your account.</target>
       </trans-unit>
+      <trans-unit id="reset.request_expired.title" resname="reset.request_expired.title">
+        <source>reset.request_expired.title</source>
+        <target>Your reset link has expired!</target>
+      </trans-unit>
+      <trans-unit id="reset.request_expired.description" resname="reset.request_expired.description">
+        <source>reset.request_expired.description</source>
+        <target>For security reasons, this link is no longer valid. You can request a new reset link.</target>
+      </trans-unit>
+      <trans-unit id="reset.request_expired.link" resname="reset.request_expired.link">
+        <source>reset.request_expired.link</source>
+        <target>Request a new link</target>
+      </trans-unit>
       <trans-unit id="qwxaFiH" resname="activation.choose_password.title">
         <source>activation.choose_password.title</source>
         <target>Please choose a password to activate your account.</target>

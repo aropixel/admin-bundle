@@ -325,6 +325,18 @@
         <source>activation.request_expired.description</source>
         <target>Si prega di contattare un amministratore per finalizzare la creazione del proprio account.</target>
       </trans-unit>
+      <trans-unit id="reset.request_expired.title" resname="reset.request_expired.title">
+        <source>reset.request_expired.title</source>
+        <target>Il tuo link di reimpostazione è scaduto!</target>
+      </trans-unit>
+      <trans-unit id="reset.request_expired.description" resname="reset.request_expired.description">
+        <source>reset.request_expired.description</source>
+        <target>Per motivi di sicurezza, questo link non è più valido. Puoi richiedere un nuovo link di reimpostazione.</target>
+      </trans-unit>
+      <trans-unit id="reset.request_expired.link" resname="reset.request_expired.link">
+        <source>reset.request_expired.link</source>
+        <target>Richiedi un nuovo link</target>
+      </trans-unit>
       <trans-unit id="qwxaFiH" resname="activation.choose_password.title">
         <source>activation.choose_password.title</source>
         <target>Si prega di scegliere una password per attivare il proprio account.</target>
